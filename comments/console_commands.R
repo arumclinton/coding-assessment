@@ -31,7 +31,7 @@ system("git init -b main")
 system("git status")
 
 #Configure Identity
-system('git config user.name "Clinton Arum"')
+system('git config user.name "arumclinton"')
 system('git config user.name "arumclinton@gmail.com"')
 
 #ReadMe file
@@ -56,6 +56,44 @@ write(
 system("git status")
 
 # Add files on Empty folders so Git can Track
-file.create("question_1_sdtm")
-file.create("question_2_adam")
-file.create("question_3_tlg")
+file.create("question_1_sdtm/01_create_ds_domain.R")
+file.create("question_2_adam/create_adsl.R")
+file.create("question_3_tlg/01_create_ae_summary_table.R")
+file.create("question_3_tlg/02_create_visualization.R")
+
+#Check 
+system("git status")
+
+#Stage and commit the files
+system("git add .")
+system("git status")
+system('git commit -m "Initialize coding assessment project skeleton"')
+
+#Errorof author not found so corrected this - Initially had as user.name
+system('git config user.email "arumclinton@gmail.com"')
+
+#Recommit
+system('git commit -m "Initialize coding assessment project skeleton"')
+system("git status")
+
+#Check Branch and Connect to Github
+system("git branch")
+
+#Connect to remote Repository
+system("git remote add origin https://github.com/arumclinton/coding-assessment.git")
+
+#Verify connection
+system("git remote -v")
+
+#Push initial skeleton
+system("git push -u origin main")
+
+
+#Verify repository status
+system("git status")
+
+#Check user
+system("git config user.name")
+system("git config user.email")
+#Couldnt Work/Push - Generated new tokens through Developer settings
+#Push through terminal this time
