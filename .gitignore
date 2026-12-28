@@ -1,6 +1,16 @@
+# R and RStudio files
 .Rproj.user/
 .Rhistory
 .Rdata
 .Ruserdata
 .Renviron
+
+# Environment files
 .env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
