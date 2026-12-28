@@ -97,3 +97,15 @@ system("git config user.name")
 system("git config user.email")
 #Couldnt Work/Push - Generated new tokens through Developer settings
 #Push through terminal this time
+
+
+#PythoN Assignment
+#Load 
+install.packages("pharmaversesdtm")
+library(pharmaversesdtm)
+ae<-pharmaversesdtm::ae
+View(ae)
+
+# Export as adae CSV file
+write.csv(ae, file ="question_4_python/adae.csv" )
+
